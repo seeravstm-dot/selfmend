@@ -1,0 +1,10 @@
+# Quotes from a public sandbox for scrapers:
+#   selfmend run examples/quotes.toml
+name = "quotes"
+urls = ["https://quotes.toscrape.com/page/{1..3}/"]
+item = ".quote"
+
+[fields]
+text = ".text"
+author = ".author"
+about = "span a@href"
